@@ -1,0 +1,988 @@
+[
+    {
+        "id": 1,
+        "name": "Sepatu Lari Nike Air Zoom Pegasus 40",
+        "brand": "Nike",
+        "category": "Sepatu Lari",
+        "code": "SP001",
+        "sku": "SP001",
+        "price_idr": 1755177,
+        "price_formatted": "Rp 1.755.177",
+        "currency": "IDR",
+        "sizes": [
+            "39",
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45"
+        ],
+        "colors": [
+            "Hitam/Putih",
+            "Hitam"
+        ],
+        "stock": 59,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Sepatu Lari Nike Air Zoom Pegasus 40 menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Produksi mengikuti standar mutu yang ketat untuk menjamin keaslian. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif. Instruksi penggunaan disertakan untuk memaksimalkan manfaat. Produk kompatibel dengan beragam aksesoris pendukung latihan. Lapisan dalam halus untuk meminimalkan risiko iritasi pada kulit. Garansi resmi tersedia sesuai kebijakan merek terkait. Struktur panel mengoptimalkan fleksibilitas pada titik-titik penting. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain. Struktur yang stabil memberikan rasa aman saat dipakai dalam berbagai kondisi. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Produk ini dibuat dari material pilihan yang dirancang untuk ketahanan jangka panjang. Grip anti-slip menjaga kontrol tetap maksimal saat kondisi licin. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Model ini cocok untuk pemula hingga pengguna tingkat lanjutan. Distribusi berat yang baik membantu menjaga stabilitas saat bergerak cepat. Dukungan purna jual tersedia melalui layanan pelanggan yang responsif. Komponen kunci telah melalui pengujian kualitas untuk memastikan performa konsisten. Bahan cepat kering membantu menjaga rasa nyaman setelah aktivitas berat. Tekstur permukaan dirancang agar mencengkeram dengan baik di banyak jenis permukaan. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Penguncian yang presisi membuat penyesuaian menjadi lebih mudah. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Konstruksi tahan benturan membantu menjaga bentuk tetap stabil lebih lama.",
+        "shipping": {
+            "weight_kg": 12.16,
+            "dimensions_cm": {
+                "l": 117,
+                "w": 45,
+                "h": 39
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 2,
+        "name": "Sepatu Futsal Adidas Predator Edge",
+        "brand": "Adidas",
+        "category": "Sepatu Futsal",
+        "code": "SP002",
+        "sku": "SP002",
+        "price_idr": 7234847,
+        "price_formatted": "Rp 7.234.847",
+        "currency": "IDR",
+        "sizes": [
+            "39",
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45"
+        ],
+        "colors": [
+            "Merah/Hitam",
+            "Coklat"
+        ],
+        "stock": 67,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Sepatu Futsal Adidas Predator Edge menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Komponen kunci telah melalui pengujian kualitas untuk memastikan performa konsisten. Sertifikasi mutu tersedia tergantung kategori produk. Bahan cepat kering membantu menjaga rasa nyaman setelah aktivitas berat. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Kemasan produk ramah lingkungan dan dapat didaur ulang. Distribusi berat yang baik membantu menjaga stabilitas saat bergerak cepat. Garansi resmi tersedia sesuai kebijakan merek terkait. Daya tahan terbukti pada penggunaan intens selama berminggu-minggu. Perawatan mudah: cukup dibersihkan dengan kain lembut dan dikeringkan alami. Lapisan dalam halus untuk meminimalkan risiko iritasi pada kulit. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Dukungan purna jual tersedia melalui layanan pelanggan yang responsif. Detail reflektif meningkatkan visibilitas ketika digunakan di cahaya minim. Grip anti-slip menjaga kontrol tetap maksimal saat kondisi licin. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain. Produk ini dibuat dari material pilihan yang dirancang untuk ketahanan jangka panjang. Struktur yang stabil memberikan rasa aman saat dipakai dalam berbagai kondisi. Konstruksi tahan benturan membantu menjaga bentuk tetap stabil lebih lama. Direkomendasikan untuk latihan harian maupun kompetisi.",
+        "shipping": {
+            "weight_kg": 12.25,
+            "dimensions_cm": {
+                "l": 80,
+                "w": 49,
+                "h": 10
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 3,
+        "name": "Jersey Bola Manchester United 24/25 Home",
+        "brand": "Manchester United",
+        "category": "Pakaian Olahraga",
+        "code": "SP003",
+        "sku": "SP003",
+        "price_idr": 5798000,
+        "price_formatted": "Rp 5.798.000",
+        "currency": "IDR",
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+        ],
+        "colors": [
+            "Merah",
+            "Abu-abu"
+        ],
+        "stock": 35,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Jersey Bola Manchester United 24/25 Home menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Produk ini dibuat dari material pilihan yang dirancang untuk ketahanan jangka panjang. Konstruksi tahan benturan membantu menjaga bentuk tetap stabil lebih lama. Instruksi penggunaan disertakan untuk memaksimalkan manfaat. Struktur panel mengoptimalkan fleksibilitas pada titik-titik penting. Model ini cocok untuk pemula hingga pengguna tingkat lanjutan. Grip anti-slip menjaga kontrol tetap maksimal saat kondisi licin. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Kemasan produk ramah lingkungan dan dapat didaur ulang. Struktur yang stabil memberikan rasa aman saat dipakai dalam berbagai kondisi. Bahan cepat kering membantu menjaga rasa nyaman setelah aktivitas berat. Daya tahan terbukti pada penggunaan intens selama berminggu-minggu. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif. Produksi mengikuti standar mutu yang ketat untuk menjamin keaslian. Lapisan dalam halus untuk meminimalkan risiko iritasi pada kulit. Direkomendasikan untuk latihan harian maupun kompetisi. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Sertifikasi mutu tersedia tergantung kategori produk. Distribusi berat yang baik membantu menjaga stabilitas saat bergerak cepat. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Garansi resmi tersedia sesuai kebijakan merek terkait. Produk kompatibel dengan beragam aksesoris pendukung latihan. Tekstur permukaan dirancang agar mencengkeram dengan baik di banyak jenis permukaan. Penguncian yang presisi membuat penyesuaian menjadi lebih mudah. Komponen kunci telah melalui pengujian kualitas untuk memastikan performa konsisten. Detail reflektif meningkatkan visibilitas ketika digunakan di cahaya minim. Perawatan mudah: cukup dibersihkan dengan kain lembut dan dikeringkan alami. Dukungan purna jual tersedia melalui layanan pelanggan yang responsif. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain.",
+        "shipping": {
+            "weight_kg": 7.42,
+            "dimensions_cm": {
+                "l": 41,
+                "w": 46,
+                "h": 35
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 4,
+        "name": "Jersey Bola Real Madrid Away 24/25",
+        "brand": "Real Madrid",
+        "category": "Pakaian Olahraga",
+        "code": "SP004",
+        "sku": "SP004",
+        "price_idr": 5099484,
+        "price_formatted": "Rp 5.099.484",
+        "currency": "IDR",
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+        ],
+        "colors": [
+            "Abu-abu",
+            "Putih"
+        ],
+        "stock": 37,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Jersey Bola Real Madrid Away 24/25 menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Distribusi berat yang baik membantu menjaga stabilitas saat bergerak cepat. Daya tahan terbukti pada penggunaan intens selama berminggu-minggu. Direkomendasikan untuk latihan harian maupun kompetisi. Produk ini dibuat dari material pilihan yang dirancang untuk ketahanan jangka panjang. Struktur yang stabil memberikan rasa aman saat dipakai dalam berbagai kondisi. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain. Model ini cocok untuk pemula hingga pengguna tingkat lanjutan. Produk kompatibel dengan beragam aksesoris pendukung latihan. Detail reflektif meningkatkan visibilitas ketika digunakan di cahaya minim. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Bahan cepat kering membantu menjaga rasa nyaman setelah aktivitas berat. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif. Komponen kunci telah melalui pengujian kualitas untuk memastikan performa konsisten. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Kemasan produk ramah lingkungan dan dapat didaur ulang. Penguncian yang presisi membuat penyesuaian menjadi lebih mudah. Konstruksi tahan benturan membantu menjaga bentuk tetap stabil lebih lama. Produksi mengikuti standar mutu yang ketat untuk menjamin keaslian. Struktur panel mengoptimalkan fleksibilitas pada titik-titik penting. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Tekstur permukaan dirancang agar mencengkeram dengan baik di banyak jenis permukaan. Instruksi penggunaan disertakan untuk memaksimalkan manfaat. Dukungan purna jual tersedia melalui layanan pelanggan yang responsif.",
+        "shipping": {
+            "weight_kg": 13.01,
+            "dimensions_cm": {
+                "l": 33,
+                "w": 22,
+                "h": 19
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 5,
+        "name": "Bola Basket Spalding NBA Grip Control",
+        "brand": "Spalding",
+        "category": "Bola Basket",
+        "code": "SP005",
+        "sku": "SP005",
+        "price_idr": 4531504,
+        "price_formatted": "Rp 4.531.504",
+        "currency": "IDR",
+        "sizes": [
+            "All Size"
+        ],
+        "colors": [
+            "Merah/Hitam",
+            "Putih"
+        ],
+        "stock": 7,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Bola Basket Spalding NBA Grip Control menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Kemasan produk ramah lingkungan dan dapat didaur ulang. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Komponen kunci telah melalui pengujian kualitas untuk memastikan performa konsisten. Bahan cepat kering membantu menjaga rasa nyaman setelah aktivitas berat. Direkomendasikan untuk latihan harian maupun kompetisi. Produk kompatibel dengan beragam aksesoris pendukung latihan. Struktur panel mengoptimalkan fleksibilitas pada titik-titik penting. Tekstur permukaan dirancang agar mencengkeram dengan baik di banyak jenis permukaan. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Sertifikasi mutu tersedia tergantung kategori produk. Lapisan dalam halus untuk meminimalkan risiko iritasi pada kulit. Garansi resmi tersedia sesuai kebijakan merek terkait. Produk ini dibuat dari material pilihan yang dirancang untuk ketahanan jangka panjang. Dukungan purna jual tersedia melalui layanan pelanggan yang responsif. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Produksi mengikuti standar mutu yang ketat untuk menjamin keaslian. Daya tahan terbukti pada penggunaan intens selama berminggu-minggu. Perawatan mudah: cukup dibersihkan dengan kain lembut dan dikeringkan alami.",
+        "shipping": {
+            "weight_kg": 6.82,
+            "dimensions_cm": {
+                "l": 48,
+                "w": 47,
+                "h": 19
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 6,
+        "name": "Bola Sepak Nike Flight",
+        "brand": "Nike",
+        "category": "Bola Sepak",
+        "code": "SP006",
+        "sku": "SP006",
+        "price_idr": 4774001,
+        "price_formatted": "Rp 4.774.001",
+        "currency": "IDR",
+        "sizes": [
+            "All Size"
+        ],
+        "colors": [
+            "Hitam/Emas",
+            "Hijau"
+        ],
+        "stock": 78,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Bola Sepak Nike Flight menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Konstruksi tahan benturan membantu menjaga bentuk tetap stabil lebih lama. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Sertifikasi mutu tersedia tergantung kategori produk. Produk kompatibel dengan beragam aksesoris pendukung latihan. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain. Komponen kunci telah melalui pengujian kualitas untuk memastikan performa konsisten. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Lapisan dalam halus untuk meminimalkan risiko iritasi pada kulit. Dukungan purna jual tersedia melalui layanan pelanggan yang responsif. Garansi resmi tersedia sesuai kebijakan merek terkait. Struktur panel mengoptimalkan fleksibilitas pada titik-titik penting. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif. Struktur yang stabil memberikan rasa aman saat dipakai dalam berbagai kondisi. Tekstur permukaan dirancang agar mencengkeram dengan baik di banyak jenis permukaan. Model ini cocok untuk pemula hingga pengguna tingkat lanjutan. Instruksi penggunaan disertakan untuk memaksimalkan manfaat. Produksi mengikuti standar mutu yang ketat untuk menjamin keaslian. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Distribusi berat yang baik membantu menjaga stabilitas saat bergerak cepat. Detail reflektif meningkatkan visibilitas ketika digunakan di cahaya minim. Produk ini dibuat dari material pilihan yang dirancang untuk ketahanan jangka panjang.",
+        "shipping": {
+            "weight_kg": 6.49,
+            "dimensions_cm": {
+                "l": 37,
+                "w": 19,
+                "h": 33
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 7,
+        "name": "Raket Badminton Yonex Astrox 88D Pro",
+        "brand": "Yonex",
+        "category": "Raket Badminton",
+        "code": "SP007",
+        "sku": "SP007",
+        "price_idr": 4467802,
+        "price_formatted": "Rp 4.467.802",
+        "currency": "IDR",
+        "sizes": [
+            "4U",
+            "3U"
+        ],
+        "colors": [
+            "Putih",
+            "Hitam"
+        ],
+        "stock": 64,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Raket Badminton Yonex Astrox 88D Pro menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Grip anti-slip menjaga kontrol tetap maksimal saat kondisi licin. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Produk kompatibel dengan beragam aksesoris pendukung latihan. Daya tahan terbukti pada penggunaan intens selama berminggu-minggu. Produksi mengikuti standar mutu yang ketat untuk menjamin keaslian. Struktur panel mengoptimalkan fleksibilitas pada titik-titik penting. Tekstur permukaan dirancang agar mencengkeram dengan baik di banyak jenis permukaan. Distribusi berat yang baik membantu menjaga stabilitas saat bergerak cepat. Dukungan purna jual tersedia melalui layanan pelanggan yang responsif. Model ini cocok untuk pemula hingga pengguna tingkat lanjutan. Bahan cepat kering membantu menjaga rasa nyaman setelah aktivitas berat. Lapisan dalam halus untuk meminimalkan risiko iritasi pada kulit. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Struktur yang stabil memberikan rasa aman saat dipakai dalam berbagai kondisi. Kemasan produk ramah lingkungan dan dapat didaur ulang. Direkomendasikan untuk latihan harian maupun kompetisi. Perawatan mudah: cukup dibersihkan dengan kain lembut dan dikeringkan alami. Produk ini dibuat dari material pilihan yang dirancang untuk ketahanan jangka panjang.",
+        "shipping": {
+            "weight_kg": 11.98,
+            "dimensions_cm": {
+                "l": 54,
+                "w": 46,
+                "h": 34
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 8,
+        "name": "Raket Tenis Wilson Pro Staff 97",
+        "brand": "Wilson",
+        "category": "Raket Tenis",
+        "code": "SP008",
+        "sku": "SP008",
+        "price_idr": 6555624,
+        "price_formatted": "Rp 6.555.624",
+        "currency": "IDR",
+        "sizes": [
+            "4U",
+            "3U"
+        ],
+        "colors": [
+            "Biru",
+            "Hitam/Emas"
+        ],
+        "stock": 39,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Raket Tenis Wilson Pro Staff 97 menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Tekstur permukaan dirancang agar mencengkeram dengan baik di banyak jenis permukaan. Instruksi penggunaan disertakan untuk memaksimalkan manfaat. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Struktur panel mengoptimalkan fleksibilitas pada titik-titik penting. Penguncian yang presisi membuat penyesuaian menjadi lebih mudah. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif. Produksi mengikuti standar mutu yang ketat untuk menjamin keaslian. Dukungan purna jual tersedia melalui layanan pelanggan yang responsif. Model ini cocok untuk pemula hingga pengguna tingkat lanjutan. Garansi resmi tersedia sesuai kebijakan merek terkait. Sertifikasi mutu tersedia tergantung kategori produk. Produk ini dibuat dari material pilihan yang dirancang untuk ketahanan jangka panjang. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain. Distribusi berat yang baik membantu menjaga stabilitas saat bergerak cepat. Direkomendasikan untuk latihan harian maupun kompetisi. Lapisan dalam halus untuk meminimalkan risiko iritasi pada kulit. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Grip anti-slip menjaga kontrol tetap maksimal saat kondisi licin. Kemasan produk ramah lingkungan dan dapat didaur ulang. Konstruksi tahan benturan membantu menjaga bentuk tetap stabil lebih lama. Perawatan mudah: cukup dibersihkan dengan kain lembut dan dikeringkan alami. Detail reflektif meningkatkan visibilitas ketika digunakan di cahaya minim. Komponen kunci telah melalui pengujian kualitas untuk memastikan performa konsisten.",
+        "shipping": {
+            "weight_kg": 9.79,
+            "dimensions_cm": {
+                "l": 97,
+                "w": 44,
+                "h": 22
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 9,
+        "name": "Matras Yoga Liforme Original",
+        "brand": "Liforme",
+        "category": "Perlengkapan Yoga",
+        "code": "SP009",
+        "sku": "SP009",
+        "price_idr": 2514508,
+        "price_formatted": "Rp 2.514.508",
+        "currency": "IDR",
+        "sizes": [
+            "All Size"
+        ],
+        "colors": [
+            "Hitam",
+            "Hijau"
+        ],
+        "stock": 75,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Matras Yoga Liforme Original menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Model ini cocok untuk pemula hingga pengguna tingkat lanjutan. Grip anti-slip menjaga kontrol tetap maksimal saat kondisi licin. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain. Instruksi penggunaan disertakan untuk memaksimalkan manfaat. Sertifikasi mutu tersedia tergantung kategori produk. Produk ini dibuat dari material pilihan yang dirancang untuk ketahanan jangka panjang. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Bahan cepat kering membantu menjaga rasa nyaman setelah aktivitas berat. Dukungan purna jual tersedia melalui layanan pelanggan yang responsif. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Produk kompatibel dengan beragam aksesoris pendukung latihan. Distribusi berat yang baik membantu menjaga stabilitas saat bergerak cepat. Struktur panel mengoptimalkan fleksibilitas pada titik-titik penting. Penguncian yang presisi membuat penyesuaian menjadi lebih mudah. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Perawatan mudah: cukup dibersihkan dengan kain lembut dan dikeringkan alami. Daya tahan terbukti pada penggunaan intens selama berminggu-minggu. Struktur yang stabil memberikan rasa aman saat dipakai dalam berbagai kondisi. Garansi resmi tersedia sesuai kebijakan merek terkait. Kemasan produk ramah lingkungan dan dapat didaur ulang. Tekstur permukaan dirancang agar mencengkeram dengan baik di banyak jenis permukaan. Direkomendasikan untuk latihan harian maupun kompetisi. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif. Konstruksi tahan benturan membantu menjaga bentuk tetap stabil lebih lama. Komponen kunci telah melalui pengujian kualitas untuk memastikan performa konsisten. Lapisan dalam halus untuk meminimalkan risiko iritasi pada kulit.",
+        "shipping": {
+            "weight_kg": 9.67,
+            "dimensions_cm": {
+                "l": 97,
+                "w": 29,
+                "h": 8
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 10,
+        "name": "Dumbbell Hex Rubber 10kg",
+        "brand": "Generic",
+        "category": "Peralatan Gym",
+        "code": "SP010",
+        "sku": "SP010",
+        "price_idr": 523632,
+        "price_formatted": "Rp 523.632",
+        "currency": "IDR",
+        "sizes": [
+            "10kg"
+        ],
+        "colors": [
+            "Abu-abu",
+            "Merah/Hitam"
+        ],
+        "stock": 49,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Dumbbell Hex Rubber 10kg menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Direkomendasikan untuk latihan harian maupun kompetisi. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif. Detail reflektif meningkatkan visibilitas ketika digunakan di cahaya minim. Sertifikasi mutu tersedia tergantung kategori produk. Produk ini dibuat dari material pilihan yang dirancang untuk ketahanan jangka panjang. Kemasan produk ramah lingkungan dan dapat didaur ulang. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Produksi mengikuti standar mutu yang ketat untuk menjamin keaslian. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Produk kompatibel dengan beragam aksesoris pendukung latihan. Bahan cepat kering membantu menjaga rasa nyaman setelah aktivitas berat. Komponen kunci telah melalui pengujian kualitas untuk memastikan performa konsisten. Dukungan purna jual tersedia melalui layanan pelanggan yang responsif. Grip anti-slip menjaga kontrol tetap maksimal saat kondisi licin. Perawatan mudah: cukup dibersihkan dengan kain lembut dan dikeringkan alami. Struktur panel mengoptimalkan fleksibilitas pada titik-titik penting. Struktur yang stabil memberikan rasa aman saat dipakai dalam berbagai kondisi. Model ini cocok untuk pemula hingga pengguna tingkat lanjutan. Distribusi berat yang baik membantu menjaga stabilitas saat bergerak cepat. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Instruksi penggunaan disertakan untuk memaksimalkan manfaat. Daya tahan terbukti pada penggunaan intens selama berminggu-minggu. Penguncian yang presisi membuat penyesuaian menjadi lebih mudah. Konstruksi tahan benturan membantu menjaga bentuk tetap stabil lebih lama. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Garansi resmi tersedia sesuai kebijakan merek terkait. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain.",
+        "shipping": {
+            "weight_kg": 12.9,
+            "dimensions_cm": {
+                "l": 117,
+                "w": 18,
+                "h": 41
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 11,
+        "name": "Treadmill Elektrik FitRun X500",
+        "brand": "FitRun",
+        "category": "Cardio Equipment",
+        "code": "SP011",
+        "sku": "SP011",
+        "price_idr": 1644891,
+        "price_formatted": "Rp 1.644.891",
+        "currency": "IDR",
+        "sizes": [
+            "All Size"
+        ],
+        "colors": [
+            "Hitam/Emas",
+            "Hitam/Putih"
+        ],
+        "stock": 26,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Treadmill Elektrik FitRun X500 menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Grip anti-slip menjaga kontrol tetap maksimal saat kondisi licin. Model ini cocok untuk pemula hingga pengguna tingkat lanjutan. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Direkomendasikan untuk latihan harian maupun kompetisi. Instruksi penggunaan disertakan untuk memaksimalkan manfaat. Sertifikasi mutu tersedia tergantung kategori produk. Produk ini dibuat dari material pilihan yang dirancang untuk ketahanan jangka panjang. Garansi resmi tersedia sesuai kebijakan merek terkait. Bahan cepat kering membantu menjaga rasa nyaman setelah aktivitas berat. Produk kompatibel dengan beragam aksesoris pendukung latihan. Daya tahan terbukti pada penggunaan intens selama berminggu-minggu. Detail reflektif meningkatkan visibilitas ketika digunakan di cahaya minim. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Struktur yang stabil memberikan rasa aman saat dipakai dalam berbagai kondisi. Struktur panel mengoptimalkan fleksibilitas pada titik-titik penting. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif. Distribusi berat yang baik membantu menjaga stabilitas saat bergerak cepat. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Komponen kunci telah melalui pengujian kualitas untuk memastikan performa konsisten. Tekstur permukaan dirancang agar mencengkeram dengan baik di banyak jenis permukaan. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain. Lapisan dalam halus untuk meminimalkan risiko iritasi pada kulit. Produksi mengikuti standar mutu yang ketat untuk menjamin keaslian. Konstruksi tahan benturan membantu menjaga bentuk tetap stabil lebih lama.",
+        "shipping": {
+            "weight_kg": 2.88,
+            "dimensions_cm": {
+                "l": 39,
+                "w": 15,
+                "h": 15
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 12,
+        "name": "Sepeda Lipat Polygon Urbano 5",
+        "brand": "Polygon",
+        "category": "Sepeda & Aksesoris",
+        "code": "SP012",
+        "sku": "SP012",
+        "price_idr": 7347959,
+        "price_formatted": "Rp 7.347.959",
+        "currency": "IDR",
+        "sizes": [
+            "20 inci"
+        ],
+        "colors": [
+            "Hitam/Putih",
+            "Merah"
+        ],
+        "stock": 80,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Sepeda Lipat Polygon Urbano 5 menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Penguncian yang presisi membuat penyesuaian menjadi lebih mudah. Direkomendasikan untuk latihan harian maupun kompetisi. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif. Konstruksi tahan benturan membantu menjaga bentuk tetap stabil lebih lama. Garansi resmi tersedia sesuai kebijakan merek terkait. Instruksi penggunaan disertakan untuk memaksimalkan manfaat. Perawatan mudah: cukup dibersihkan dengan kain lembut dan dikeringkan alami. Tekstur permukaan dirancang agar mencengkeram dengan baik di banyak jenis permukaan. Produk kompatibel dengan beragam aksesoris pendukung latihan. Dukungan purna jual tersedia melalui layanan pelanggan yang responsif. Produksi mengikuti standar mutu yang ketat untuk menjamin keaslian. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Model ini cocok untuk pemula hingga pengguna tingkat lanjutan. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Kemasan produk ramah lingkungan dan dapat didaur ulang. Detail reflektif meningkatkan visibilitas ketika digunakan di cahaya minim. Bahan cepat kering membantu menjaga rasa nyaman setelah aktivitas berat. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Daya tahan terbukti pada penggunaan intens selama berminggu-minggu. Struktur panel mengoptimalkan fleksibilitas pada titik-titik penting. Struktur yang stabil memberikan rasa aman saat dipakai dalam berbagai kondisi. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Lapisan dalam halus untuk meminimalkan risiko iritasi pada kulit. Grip anti-slip menjaga kontrol tetap maksimal saat kondisi licin. Produk ini dibuat dari material pilihan yang dirancang untuk ketahanan jangka panjang. Komponen kunci telah melalui pengujian kualitas untuk memastikan performa konsisten. Sertifikasi mutu tersedia tergantung kategori produk.",
+        "shipping": {
+            "weight_kg": 12.23,
+            "dimensions_cm": {
+                "l": 106,
+                "w": 19,
+                "h": 41
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 13,
+        "name": "Sepatu Lari Asics Gel-Kayano 30",
+        "brand": "Asics",
+        "category": "Sepatu Lari",
+        "code": "SP013",
+        "sku": "SP013",
+        "price_idr": 5037046,
+        "price_formatted": "Rp 5.037.046",
+        "currency": "IDR",
+        "sizes": [
+            "39",
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45"
+        ],
+        "colors": [
+            "Abu-abu",
+            "Coklat"
+        ],
+        "stock": 50,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Sepatu Lari Asics Gel-Kayano 30 menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Struktur yang stabil memberikan rasa aman saat dipakai dalam berbagai kondisi. Sertifikasi mutu tersedia tergantung kategori produk. Detail reflektif meningkatkan visibilitas ketika digunakan di cahaya minim. Instruksi penggunaan disertakan untuk memaksimalkan manfaat. Distribusi berat yang baik membantu menjaga stabilitas saat bergerak cepat. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Penguncian yang presisi membuat penyesuaian menjadi lebih mudah. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Kemasan produk ramah lingkungan dan dapat didaur ulang. Garansi resmi tersedia sesuai kebijakan merek terkait. Grip anti-slip menjaga kontrol tetap maksimal saat kondisi licin. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif. Produksi mengikuti standar mutu yang ketat untuk menjamin keaslian. Lapisan dalam halus untuk meminimalkan risiko iritasi pada kulit. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Komponen kunci telah melalui pengujian kualitas untuk memastikan performa konsisten. Konstruksi tahan benturan membantu menjaga bentuk tetap stabil lebih lama. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Struktur panel mengoptimalkan fleksibilitas pada titik-titik penting. Direkomendasikan untuk latihan harian maupun kompetisi. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Dukungan purna jual tersedia melalui layanan pelanggan yang responsif. Perawatan mudah: cukup dibersihkan dengan kain lembut dan dikeringkan alami.",
+        "shipping": {
+            "weight_kg": 9.72,
+            "dimensions_cm": {
+                "l": 96,
+                "w": 29,
+                "h": 27
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 14,
+        "name": "Kacamata Renang Speedo Fastskin Elite",
+        "brand": "Speedo",
+        "category": "Perlengkapan Renang",
+        "code": "SP014",
+        "sku": "SP014",
+        "price_idr": 748828,
+        "price_formatted": "Rp 748.828",
+        "currency": "IDR",
+        "sizes": [
+            "All Size"
+        ],
+        "colors": [
+            "Abu-abu",
+            "Biru"
+        ],
+        "stock": 41,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Kacamata Renang Speedo Fastskin Elite menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Direkomendasikan untuk latihan harian maupun kompetisi. Model ini cocok untuk pemula hingga pengguna tingkat lanjutan. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Garansi resmi tersedia sesuai kebijakan merek terkait. Struktur panel mengoptimalkan fleksibilitas pada titik-titik penting. Komponen kunci telah melalui pengujian kualitas untuk memastikan performa konsisten. Distribusi berat yang baik membantu menjaga stabilitas saat bergerak cepat. Instruksi penggunaan disertakan untuk memaksimalkan manfaat. Kemasan produk ramah lingkungan dan dapat didaur ulang. Struktur yang stabil memberikan rasa aman saat dipakai dalam berbagai kondisi. Tekstur permukaan dirancang agar mencengkeram dengan baik di banyak jenis permukaan. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Perawatan mudah: cukup dibersihkan dengan kain lembut dan dikeringkan alami. Daya tahan terbukti pada penggunaan intens selama berminggu-minggu. Produk ini dibuat dari material pilihan yang dirancang untuk ketahanan jangka panjang. Grip anti-slip menjaga kontrol tetap maksimal saat kondisi licin. Lapisan dalam halus untuk meminimalkan risiko iritasi pada kulit. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Detail reflektif meningkatkan visibilitas ketika digunakan di cahaya minim. Bahan cepat kering membantu menjaga rasa nyaman setelah aktivitas berat. Produk kompatibel dengan beragam aksesoris pendukung latihan. Penguncian yang presisi membuat penyesuaian menjadi lebih mudah. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Sertifikasi mutu tersedia tergantung kategori produk. Dukungan purna jual tersedia melalui layanan pelanggan yang responsif. Konstruksi tahan benturan membantu menjaga bentuk tetap stabil lebih lama. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain. Produksi mengikuti standar mutu yang ketat untuk menjamin keaslian.",
+        "shipping": {
+            "weight_kg": 1.94,
+            "dimensions_cm": {
+                "l": 82,
+                "w": 38,
+                "h": 26
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 15,
+        "name": "Papan Selancar Softboard 7’0”",
+        "brand": "Generic",
+        "category": "Surfing",
+        "code": "SP015",
+        "sku": "SP015",
+        "price_idr": 5722402,
+        "price_formatted": "Rp 5.722.402",
+        "currency": "IDR",
+        "sizes": [
+            "All Size"
+        ],
+        "colors": [
+            "Hitam/Putih",
+            "Putih"
+        ],
+        "stock": 23,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Papan Selancar Softboard 7’0” menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Lapisan dalam halus untuk meminimalkan risiko iritasi pada kulit. Grip anti-slip menjaga kontrol tetap maksimal saat kondisi licin. Dukungan purna jual tersedia melalui layanan pelanggan yang responsif. Konstruksi tahan benturan membantu menjaga bentuk tetap stabil lebih lama. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif. Garansi resmi tersedia sesuai kebijakan merek terkait. Produk kompatibel dengan beragam aksesoris pendukung latihan. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Struktur yang stabil memberikan rasa aman saat dipakai dalam berbagai kondisi. Direkomendasikan untuk latihan harian maupun kompetisi. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Perawatan mudah: cukup dibersihkan dengan kain lembut dan dikeringkan alami. Daya tahan terbukti pada penggunaan intens selama berminggu-minggu. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Penguncian yang presisi membuat penyesuaian menjadi lebih mudah. Komponen kunci telah melalui pengujian kualitas untuk memastikan performa konsisten. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Kemasan produk ramah lingkungan dan dapat didaur ulang. Produk ini dibuat dari material pilihan yang dirancang untuk ketahanan jangka panjang. Instruksi penggunaan disertakan untuk memaksimalkan manfaat. Model ini cocok untuk pemula hingga pengguna tingkat lanjutan. Tekstur permukaan dirancang agar mencengkeram dengan baik di banyak jenis permukaan.",
+        "shipping": {
+            "weight_kg": 5.74,
+            "dimensions_cm": {
+                "l": 35,
+                "w": 50,
+                "h": 41
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 16,
+        "name": "Bola Voli Mikasa V200W",
+        "brand": "Mikasa",
+        "category": "Bola Voli",
+        "code": "SP016",
+        "sku": "SP016",
+        "price_idr": 1538456,
+        "price_formatted": "Rp 1.538.456",
+        "currency": "IDR",
+        "sizes": [
+            "All Size"
+        ],
+        "colors": [
+            "Biru",
+            "Merah/Hitam"
+        ],
+        "stock": 6,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Bola Voli Mikasa V200W menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Instruksi penggunaan disertakan untuk memaksimalkan manfaat. Bahan cepat kering membantu menjaga rasa nyaman setelah aktivitas berat. Lapisan dalam halus untuk meminimalkan risiko iritasi pada kulit. Komponen kunci telah melalui pengujian kualitas untuk memastikan performa konsisten. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif. Grip anti-slip menjaga kontrol tetap maksimal saat kondisi licin. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Tekstur permukaan dirancang agar mencengkeram dengan baik di banyak jenis permukaan. Produk ini dibuat dari material pilihan yang dirancang untuk ketahanan jangka panjang. Distribusi berat yang baik membantu menjaga stabilitas saat bergerak cepat. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain. Garansi resmi tersedia sesuai kebijakan merek terkait. Sertifikasi mutu tersedia tergantung kategori produk. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Direkomendasikan untuk latihan harian maupun kompetisi. Daya tahan terbukti pada penggunaan intens selama berminggu-minggu. Produksi mengikuti standar mutu yang ketat untuk menjamin keaslian. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Kemasan produk ramah lingkungan dan dapat didaur ulang. Produk kompatibel dengan beragam aksesoris pendukung latihan. Struktur yang stabil memberikan rasa aman saat dipakai dalam berbagai kondisi. Penguncian yang presisi membuat penyesuaian menjadi lebih mudah. Detail reflektif meningkatkan visibilitas ketika digunakan di cahaya minim. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Konstruksi tahan benturan membantu menjaga bentuk tetap stabil lebih lama.",
+        "shipping": {
+            "weight_kg": 4.6,
+            "dimensions_cm": {
+                "l": 106,
+                "w": 36,
+                "h": 25
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 17,
+        "name": "Tas Gym Nike Brasilia Duffel Medium",
+        "brand": "Nike",
+        "category": "Tas & Aksesoris",
+        "code": "SP017",
+        "sku": "SP017",
+        "price_idr": 5141622,
+        "price_formatted": "Rp 5.141.622",
+        "currency": "IDR",
+        "sizes": [
+            "All Size"
+        ],
+        "colors": [
+            "Kuning/Biru",
+            "Hijau"
+        ],
+        "stock": 76,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Tas Gym Nike Brasilia Duffel Medium menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Direkomendasikan untuk latihan harian maupun kompetisi. Dukungan purna jual tersedia melalui layanan pelanggan yang responsif. Perawatan mudah: cukup dibersihkan dengan kain lembut dan dikeringkan alami. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Tekstur permukaan dirancang agar mencengkeram dengan baik di banyak jenis permukaan. Produk ini dibuat dari material pilihan yang dirancang untuk ketahanan jangka panjang. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Model ini cocok untuk pemula hingga pengguna tingkat lanjutan. Kemasan produk ramah lingkungan dan dapat didaur ulang. Detail reflektif meningkatkan visibilitas ketika digunakan di cahaya minim. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Instruksi penggunaan disertakan untuk memaksimalkan manfaat. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Struktur panel mengoptimalkan fleksibilitas pada titik-titik penting. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain. Daya tahan terbukti pada penggunaan intens selama berminggu-minggu. Penguncian yang presisi membuat penyesuaian menjadi lebih mudah. Produk kompatibel dengan beragam aksesoris pendukung latihan. Grip anti-slip menjaga kontrol tetap maksimal saat kondisi licin. Struktur yang stabil memberikan rasa aman saat dipakai dalam berbagai kondisi. Lapisan dalam halus untuk meminimalkan risiko iritasi pada kulit.",
+        "shipping": {
+            "weight_kg": 13.17,
+            "dimensions_cm": {
+                "l": 117,
+                "w": 59,
+                "h": 41
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 18,
+        "name": "Headset Running Shokz OpenRun Pro",
+        "brand": "Generic",
+        "category": "Aksesoris Audio Olahraga",
+        "code": "SP018",
+        "sku": "SP018",
+        "price_idr": 4566911,
+        "price_formatted": "Rp 4.566.911",
+        "currency": "IDR",
+        "sizes": [
+            "All Size"
+        ],
+        "colors": [
+            "Hitam/Putih",
+            "Coklat"
+        ],
+        "stock": 59,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Headset Running Shokz OpenRun Pro menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Kemasan produk ramah lingkungan dan dapat didaur ulang. Direkomendasikan untuk latihan harian maupun kompetisi. Model ini cocok untuk pemula hingga pengguna tingkat lanjutan. Bahan cepat kering membantu menjaga rasa nyaman setelah aktivitas berat. Struktur panel mengoptimalkan fleksibilitas pada titik-titik penting. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Penguncian yang presisi membuat penyesuaian menjadi lebih mudah. Komponen kunci telah melalui pengujian kualitas untuk memastikan performa konsisten. Detail reflektif meningkatkan visibilitas ketika digunakan di cahaya minim. Grip anti-slip menjaga kontrol tetap maksimal saat kondisi licin. Konstruksi tahan benturan membantu menjaga bentuk tetap stabil lebih lama. Produksi mengikuti standar mutu yang ketat untuk menjamin keaslian. Distribusi berat yang baik membantu menjaga stabilitas saat bergerak cepat. Lapisan dalam halus untuk meminimalkan risiko iritasi pada kulit. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Struktur yang stabil memberikan rasa aman saat dipakai dalam berbagai kondisi. Perawatan mudah: cukup dibersihkan dengan kain lembut dan dikeringkan alami. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Tekstur permukaan dirancang agar mencengkeram dengan baik di banyak jenis permukaan. Produk kompatibel dengan beragam aksesoris pendukung latihan. Instruksi penggunaan disertakan untuk memaksimalkan manfaat. Produk ini dibuat dari material pilihan yang dirancang untuk ketahanan jangka panjang. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain. Daya tahan terbukti pada penggunaan intens selama berminggu-minggu. Sertifikasi mutu tersedia tergantung kategori produk. Garansi resmi tersedia sesuai kebijakan merek terkait. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif. Dukungan purna jual tersedia melalui layanan pelanggan yang responsif.",
+        "shipping": {
+            "weight_kg": 11.28,
+            "dimensions_cm": {
+                "l": 71,
+                "w": 24,
+                "h": 44
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 19,
+        "name": "Kaos Lari Under Armour Tech 2.0",
+        "brand": "Under Armour",
+        "category": "Pakaian Lari",
+        "code": "SP019",
+        "sku": "SP019",
+        "price_idr": 1088369,
+        "price_formatted": "Rp 1.088.369",
+        "currency": "IDR",
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+        ],
+        "colors": [
+            "Merah/Hitam",
+            "Kuning/Biru"
+        ],
+        "stock": 14,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Kaos Lari Under Armour Tech 2.0 menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Bahan cepat kering membantu menjaga rasa nyaman setelah aktivitas berat. Tekstur permukaan dirancang agar mencengkeram dengan baik di banyak jenis permukaan. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif. Sertifikasi mutu tersedia tergantung kategori produk. Garansi resmi tersedia sesuai kebijakan merek terkait. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Perawatan mudah: cukup dibersihkan dengan kain lembut dan dikeringkan alami. Detail reflektif meningkatkan visibilitas ketika digunakan di cahaya minim. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Dukungan purna jual tersedia melalui layanan pelanggan yang responsif. Produk ini dibuat dari material pilihan yang dirancang untuk ketahanan jangka panjang. Struktur panel mengoptimalkan fleksibilitas pada titik-titik penting. Komponen kunci telah melalui pengujian kualitas untuk memastikan performa konsisten. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain. Direkomendasikan untuk latihan harian maupun kompetisi. Instruksi penggunaan disertakan untuk memaksimalkan manfaat. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Produksi mengikuti standar mutu yang ketat untuk menjamin keaslian. Struktur yang stabil memberikan rasa aman saat dipakai dalam berbagai kondisi. Penguncian yang presisi membuat penyesuaian menjadi lebih mudah. Daya tahan terbukti pada penggunaan intens selama berminggu-minggu. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Lapisan dalam halus untuk meminimalkan risiko iritasi pada kulit. Model ini cocok untuk pemula hingga pengguna tingkat lanjutan. Kemasan produk ramah lingkungan dan dapat didaur ulang. Produk kompatibel dengan beragam aksesoris pendukung latihan.",
+        "shipping": {
+            "weight_kg": 9.0,
+            "dimensions_cm": {
+                "l": 32,
+                "w": 57,
+                "h": 13
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 20,
+        "name": "Celana Training Adidas Tiro 23",
+        "brand": "Adidas",
+        "category": "Pakaian Training",
+        "code": "SP020",
+        "sku": "SP020",
+        "price_idr": 2401562,
+        "price_formatted": "Rp 2.401.562",
+        "currency": "IDR",
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+        ],
+        "colors": [
+            "Coklat",
+            "Hitam"
+        ],
+        "stock": 7,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Celana Training Adidas Tiro 23 menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain. Grip anti-slip menjaga kontrol tetap maksimal saat kondisi licin. Komponen kunci telah melalui pengujian kualitas untuk memastikan performa konsisten. Direkomendasikan untuk latihan harian maupun kompetisi. Perawatan mudah: cukup dibersihkan dengan kain lembut dan dikeringkan alami. Konstruksi tahan benturan membantu menjaga bentuk tetap stabil lebih lama. Model ini cocok untuk pemula hingga pengguna tingkat lanjutan. Garansi resmi tersedia sesuai kebijakan merek terkait. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Sertifikasi mutu tersedia tergantung kategori produk. Produk kompatibel dengan beragam aksesoris pendukung latihan. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Tekstur permukaan dirancang agar mencengkeram dengan baik di banyak jenis permukaan. Detail reflektif meningkatkan visibilitas ketika digunakan di cahaya minim. Struktur panel mengoptimalkan fleksibilitas pada titik-titik penting. Bahan cepat kering membantu menjaga rasa nyaman setelah aktivitas berat. Penguncian yang presisi membuat penyesuaian menjadi lebih mudah. Lapisan dalam halus untuk meminimalkan risiko iritasi pada kulit. Distribusi berat yang baik membantu menjaga stabilitas saat bergerak cepat. Instruksi penggunaan disertakan untuk memaksimalkan manfaat. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Produksi mengikuti standar mutu yang ketat untuk menjamin keaslian. Dukungan purna jual tersedia melalui layanan pelanggan yang responsif. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Daya tahan terbukti pada penggunaan intens selama berminggu-minggu.",
+        "shipping": {
+            "weight_kg": 5.13,
+            "dimensions_cm": {
+                "l": 109,
+                "w": 51,
+                "h": 23
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 21,
+        "name": "Sarung Tangan Gym Harbinger Pro Wristwrap",
+        "brand": "Harbinger",
+        "category": "Aksesoris Gym",
+        "code": "SP021",
+        "sku": "SP021",
+        "price_idr": 6861133,
+        "price_formatted": "Rp 6.861.133",
+        "currency": "IDR",
+        "sizes": [
+            "All Size"
+        ],
+        "colors": [
+            "Hitam/Emas",
+            "Merah/Hitam"
+        ],
+        "stock": 7,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Sarung Tangan Gym Harbinger Pro Wristwrap menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Produk ini dibuat dari material pilihan yang dirancang untuk ketahanan jangka panjang. Komponen kunci telah melalui pengujian kualitas untuk memastikan performa konsisten. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Detail reflektif meningkatkan visibilitas ketika digunakan di cahaya minim. Struktur panel mengoptimalkan fleksibilitas pada titik-titik penting. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Garansi resmi tersedia sesuai kebijakan merek terkait. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Distribusi berat yang baik membantu menjaga stabilitas saat bergerak cepat. Kemasan produk ramah lingkungan dan dapat didaur ulang. Dukungan purna jual tersedia melalui layanan pelanggan yang responsif. Grip anti-slip menjaga kontrol tetap maksimal saat kondisi licin. Struktur yang stabil memberikan rasa aman saat dipakai dalam berbagai kondisi. Perawatan mudah: cukup dibersihkan dengan kain lembut dan dikeringkan alami. Penguncian yang presisi membuat penyesuaian menjadi lebih mudah. Tekstur permukaan dirancang agar mencengkeram dengan baik di banyak jenis permukaan. Lapisan dalam halus untuk meminimalkan risiko iritasi pada kulit. Model ini cocok untuk pemula hingga pengguna tingkat lanjutan. Konstruksi tahan benturan membantu menjaga bentuk tetap stabil lebih lama. Bahan cepat kering membantu menjaga rasa nyaman setelah aktivitas berat. Daya tahan terbukti pada penggunaan intens selama berminggu-minggu. Direkomendasikan untuk latihan harian maupun kompetisi. Instruksi penggunaan disertakan untuk memaksimalkan manfaat. Produk kompatibel dengan beragam aksesoris pendukung latihan. Produksi mengikuti standar mutu yang ketat untuk menjamin keaslian. Sertifikasi mutu tersedia tergantung kategori produk. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna.",
+        "shipping": {
+            "weight_kg": 9.83,
+            "dimensions_cm": {
+                "l": 43,
+                "w": 34,
+                "h": 19
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 22,
+        "name": "Speed Rope RPM Comp4",
+        "brand": "RPM",
+        "category": "Peralatan Cross-Training",
+        "code": "SP022",
+        "sku": "SP022",
+        "price_idr": 5760498,
+        "price_formatted": "Rp 5.760.498",
+        "currency": "IDR",
+        "sizes": [
+            "All Size"
+        ],
+        "colors": [
+            "Merah",
+            "Hijau"
+        ],
+        "stock": 75,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Speed Rope RPM Comp4 menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Penguncian yang presisi membuat penyesuaian menjadi lebih mudah. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Instruksi penggunaan disertakan untuk memaksimalkan manfaat. Produk ini dibuat dari material pilihan yang dirancang untuk ketahanan jangka panjang. Dukungan purna jual tersedia melalui layanan pelanggan yang responsif. Detail reflektif meningkatkan visibilitas ketika digunakan di cahaya minim. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Bahan cepat kering membantu menjaga rasa nyaman setelah aktivitas berat. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain. Struktur yang stabil memberikan rasa aman saat dipakai dalam berbagai kondisi. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Model ini cocok untuk pemula hingga pengguna tingkat lanjutan. Lapisan dalam halus untuk meminimalkan risiko iritasi pada kulit. Komponen kunci telah melalui pengujian kualitas untuk memastikan performa konsisten. Produksi mengikuti standar mutu yang ketat untuk menjamin keaslian. Sertifikasi mutu tersedia tergantung kategori produk. Struktur panel mengoptimalkan fleksibilitas pada titik-titik penting. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif. Perawatan mudah: cukup dibersihkan dengan kain lembut dan dikeringkan alami. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Garansi resmi tersedia sesuai kebijakan merek terkait. Tekstur permukaan dirancang agar mencengkeram dengan baik di banyak jenis permukaan. Grip anti-slip menjaga kontrol tetap maksimal saat kondisi licin. Kemasan produk ramah lingkungan dan dapat didaur ulang. Distribusi berat yang baik membantu menjaga stabilitas saat bergerak cepat. Direkomendasikan untuk latihan harian maupun kompetisi. Daya tahan terbukti pada penggunaan intens selama berminggu-minggu.",
+        "shipping": {
+            "weight_kg": 8.53,
+            "dimensions_cm": {
+                "l": 100,
+                "w": 29,
+                "h": 10
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 23,
+        "name": "Jaket Lari Nike Windrunner",
+        "brand": "Nike",
+        "category": "Pakaian Lari",
+        "code": "SP023",
+        "sku": "SP023",
+        "price_idr": 513697,
+        "price_formatted": "Rp 513.697",
+        "currency": "IDR",
+        "sizes": [
+            "S",
+            "M",
+            "L",
+            "XL",
+            "XXL"
+        ],
+        "colors": [
+            "Merah",
+            "Hijau"
+        ],
+        "stock": 41,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Jaket Lari Nike Windrunner menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Distribusi berat yang baik membantu menjaga stabilitas saat bergerak cepat. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Bahan cepat kering membantu menjaga rasa nyaman setelah aktivitas berat. Perawatan mudah: cukup dibersihkan dengan kain lembut dan dikeringkan alami. Sertifikasi mutu tersedia tergantung kategori produk. Garansi resmi tersedia sesuai kebijakan merek terkait. Daya tahan terbukti pada penggunaan intens selama berminggu-minggu. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Komponen kunci telah melalui pengujian kualitas untuk memastikan performa konsisten. Kemasan produk ramah lingkungan dan dapat didaur ulang. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Produk kompatibel dengan beragam aksesoris pendukung latihan. Penguncian yang presisi membuat penyesuaian menjadi lebih mudah. Direkomendasikan untuk latihan harian maupun kompetisi. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Detail reflektif meningkatkan visibilitas ketika digunakan di cahaya minim. Instruksi penggunaan disertakan untuk memaksimalkan manfaat. Grip anti-slip menjaga kontrol tetap maksimal saat kondisi licin. Konstruksi tahan benturan membantu menjaga bentuk tetap stabil lebih lama. Tekstur permukaan dirancang agar mencengkeram dengan baik di banyak jenis permukaan.",
+        "shipping": {
+            "weight_kg": 5.26,
+            "dimensions_cm": {
+                "l": 53,
+                "w": 39,
+                "h": 21
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 24,
+        "name": "Sepatu Hiking Salomon X Ultra 4 GTX",
+        "brand": "Salomon",
+        "category": "Sepatu Hiking",
+        "code": "SP024",
+        "sku": "SP024",
+        "price_idr": 6260438,
+        "price_formatted": "Rp 6.260.438",
+        "currency": "IDR",
+        "sizes": [
+            "39",
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45"
+        ],
+        "colors": [
+            "Putih",
+            "Merah"
+        ],
+        "stock": 69,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Sepatu Hiking Salomon X Ultra 4 GTX menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Model ini cocok untuk pemula hingga pengguna tingkat lanjutan. Produksi mengikuti standar mutu yang ketat untuk menjamin keaslian. Distribusi berat yang baik membantu menjaga stabilitas saat bergerak cepat. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Grip anti-slip menjaga kontrol tetap maksimal saat kondisi licin. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Daya tahan terbukti pada penggunaan intens selama berminggu-minggu. Bahan cepat kering membantu menjaga rasa nyaman setelah aktivitas berat. Dukungan purna jual tersedia melalui layanan pelanggan yang responsif. Instruksi penggunaan disertakan untuk memaksimalkan manfaat. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Direkomendasikan untuk latihan harian maupun kompetisi. Lapisan dalam halus untuk meminimalkan risiko iritasi pada kulit. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Tekstur permukaan dirancang agar mencengkeram dengan baik di banyak jenis permukaan. Penguncian yang presisi membuat penyesuaian menjadi lebih mudah. Perawatan mudah: cukup dibersihkan dengan kain lembut dan dikeringkan alami. Sertifikasi mutu tersedia tergantung kategori produk. Komponen kunci telah melalui pengujian kualitas untuk memastikan performa konsisten. Struktur yang stabil memberikan rasa aman saat dipakai dalam berbagai kondisi. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif. Detail reflektif meningkatkan visibilitas ketika digunakan di cahaya minim. Produk kompatibel dengan beragam aksesoris pendukung latihan. Konstruksi tahan benturan membantu menjaga bentuk tetap stabil lebih lama. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Garansi resmi tersedia sesuai kebijakan merek terkait.",
+        "shipping": {
+            "weight_kg": 13.91,
+            "dimensions_cm": {
+                "l": 27,
+                "w": 32,
+                "h": 10
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 25,
+        "name": "Paddle Tenis Babolat Technical Viper",
+        "brand": "Babolat",
+        "category": "Peralatan Raket",
+        "code": "SP025",
+        "sku": "SP025",
+        "price_idr": 5592529,
+        "price_formatted": "Rp 5.592.529",
+        "currency": "IDR",
+        "sizes": [
+            "All Size"
+        ],
+        "colors": [
+            "Abu-abu",
+            "Hitam/Emas"
+        ],
+        "stock": 80,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Paddle Tenis Babolat Technical Viper menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Daya tahan terbukti pada penggunaan intens selama berminggu-minggu. Tekstur permukaan dirancang agar mencengkeram dengan baik di banyak jenis permukaan. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain. Model ini cocok untuk pemula hingga pengguna tingkat lanjutan. Detail reflektif meningkatkan visibilitas ketika digunakan di cahaya minim. Penguncian yang presisi membuat penyesuaian menjadi lebih mudah. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Kemasan produk ramah lingkungan dan dapat didaur ulang. Dukungan purna jual tersedia melalui layanan pelanggan yang responsif. Produk ini dibuat dari material pilihan yang dirancang untuk ketahanan jangka panjang. Bahan cepat kering membantu menjaga rasa nyaman setelah aktivitas berat. Komponen kunci telah melalui pengujian kualitas untuk memastikan performa konsisten. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif. Instruksi penggunaan disertakan untuk memaksimalkan manfaat. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Sertifikasi mutu tersedia tergantung kategori produk. Produk kompatibel dengan beragam aksesoris pendukung latihan. Struktur yang stabil memberikan rasa aman saat dipakai dalam berbagai kondisi. Grip anti-slip menjaga kontrol tetap maksimal saat kondisi licin. Struktur panel mengoptimalkan fleksibilitas pada titik-titik penting. Distribusi berat yang baik membantu menjaga stabilitas saat bergerak cepat. Direkomendasikan untuk latihan harian maupun kompetisi. Produksi mengikuti standar mutu yang ketat untuk menjamin keaslian. Lapisan dalam halus untuk meminimalkan risiko iritasi pada kulit. Konstruksi tahan benturan membantu menjaga bentuk tetap stabil lebih lama. Garansi resmi tersedia sesuai kebijakan merek terkait. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Perawatan mudah: cukup dibersihkan dengan kain lembut dan dikeringkan alami.",
+        "shipping": {
+            "weight_kg": 7.18,
+            "dimensions_cm": {
+                "l": 120,
+                "w": 18,
+                "h": 35
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 26,
+        "name": "Helm Sepeda Giro Syntax MIPS",
+        "brand": "Giro",
+        "category": "Sepeda & Aksesoris",
+        "code": "SP026",
+        "sku": "SP026",
+        "price_idr": 1844001,
+        "price_formatted": "Rp 1.844.001",
+        "currency": "IDR",
+        "sizes": [
+            "M",
+            "L"
+        ],
+        "colors": [
+            "Hijau",
+            "Hitam/Emas"
+        ],
+        "stock": 13,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Helm Sepeda Giro Syntax MIPS menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Lapisan dalam halus untuk meminimalkan risiko iritasi pada kulit. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Produk kompatibel dengan beragam aksesoris pendukung latihan. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Direkomendasikan untuk latihan harian maupun kompetisi. Tekstur permukaan dirancang agar mencengkeram dengan baik di banyak jenis permukaan. Daya tahan terbukti pada penggunaan intens selama berminggu-minggu. Struktur yang stabil memberikan rasa aman saat dipakai dalam berbagai kondisi. Instruksi penggunaan disertakan untuk memaksimalkan manfaat. Bahan cepat kering membantu menjaga rasa nyaman setelah aktivitas berat. Konstruksi tahan benturan membantu menjaga bentuk tetap stabil lebih lama. Penguncian yang presisi membuat penyesuaian menjadi lebih mudah. Struktur panel mengoptimalkan fleksibilitas pada titik-titik penting. Kemasan produk ramah lingkungan dan dapat didaur ulang. Komponen kunci telah melalui pengujian kualitas untuk memastikan performa konsisten. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif. Model ini cocok untuk pemula hingga pengguna tingkat lanjutan. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain. Dukungan purna jual tersedia melalui layanan pelanggan yang responsif. Garansi resmi tersedia sesuai kebijakan merek terkait. Produksi mengikuti standar mutu yang ketat untuk menjamin keaslian. Produk ini dibuat dari material pilihan yang dirancang untuk ketahanan jangka panjang.",
+        "shipping": {
+            "weight_kg": 5.09,
+            "dimensions_cm": {
+                "l": 41,
+                "w": 44,
+                "h": 35
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 27,
+        "name": "Sepatu Skate Vans Old Skool Pro",
+        "brand": "Vans",
+        "category": "Sepatu Skate",
+        "code": "SP027",
+        "sku": "SP027",
+        "price_idr": 6555909,
+        "price_formatted": "Rp 6.555.909",
+        "currency": "IDR",
+        "sizes": [
+            "39",
+            "40",
+            "41",
+            "42",
+            "43",
+            "44",
+            "45"
+        ],
+        "colors": [
+            "Hitam/Emas",
+            "Coklat"
+        ],
+        "stock": 58,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Sepatu Skate Vans Old Skool Pro menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Dukungan purna jual tersedia melalui layanan pelanggan yang responsif. Produksi mengikuti standar mutu yang ketat untuk menjamin keaslian. Instruksi penggunaan disertakan untuk memaksimalkan manfaat. Perawatan mudah: cukup dibersihkan dengan kain lembut dan dikeringkan alami. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Direkomendasikan untuk latihan harian maupun kompetisi. Grip anti-slip menjaga kontrol tetap maksimal saat kondisi licin. Bahan cepat kering membantu menjaga rasa nyaman setelah aktivitas berat. Tekstur permukaan dirancang agar mencengkeram dengan baik di banyak jenis permukaan. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Konstruksi tahan benturan membantu menjaga bentuk tetap stabil lebih lama. Detail reflektif meningkatkan visibilitas ketika digunakan di cahaya minim. Penguncian yang presisi membuat penyesuaian menjadi lebih mudah. Struktur panel mengoptimalkan fleksibilitas pada titik-titik penting. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain. Garansi resmi tersedia sesuai kebijakan merek terkait. Lapisan dalam halus untuk meminimalkan risiko iritasi pada kulit. Struktur yang stabil memberikan rasa aman saat dipakai dalam berbagai kondisi. Produk kompatibel dengan beragam aksesoris pendukung latihan. Sertifikasi mutu tersedia tergantung kategori produk. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Distribusi berat yang baik membantu menjaga stabilitas saat bergerak cepat. Model ini cocok untuk pemula hingga pengguna tingkat lanjutan. Produk ini dibuat dari material pilihan yang dirancang untuk ketahanan jangka panjang. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif.",
+        "shipping": {
+            "weight_kg": 2.76,
+            "dimensions_cm": {
+                "l": 104,
+                "w": 55,
+                "h": 37
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 28,
+        "name": "Foam Roller TriggerPoint GRID",
+        "brand": "TriggerPoint",
+        "category": "Recovery & Mobility",
+        "code": "SP028",
+        "sku": "SP028",
+        "price_idr": 7455350,
+        "price_formatted": "Rp 7.455.350",
+        "currency": "IDR",
+        "sizes": [
+            "All Size"
+        ],
+        "colors": [
+            "Merah/Hitam",
+            "Kuning/Biru"
+        ],
+        "stock": 47,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Foam Roller TriggerPoint GRID menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Produk ini dibuat dari material pilihan yang dirancang untuk ketahanan jangka panjang. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Produk kompatibel dengan beragam aksesoris pendukung latihan. Konstruksi tahan benturan membantu menjaga bentuk tetap stabil lebih lama. Lapisan dalam halus untuk meminimalkan risiko iritasi pada kulit. Distribusi berat yang baik membantu menjaga stabilitas saat bergerak cepat. Bahan cepat kering membantu menjaga rasa nyaman setelah aktivitas berat. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Direkomendasikan untuk latihan harian maupun kompetisi. Model ini cocok untuk pemula hingga pengguna tingkat lanjutan. Garansi resmi tersedia sesuai kebijakan merek terkait. Produksi mengikuti standar mutu yang ketat untuk menjamin keaslian. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Komponen kunci telah melalui pengujian kualitas untuk memastikan performa konsisten. Penguncian yang presisi membuat penyesuaian menjadi lebih mudah. Struktur yang stabil memberikan rasa aman saat dipakai dalam berbagai kondisi. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif. Detail reflektif meningkatkan visibilitas ketika digunakan di cahaya minim.",
+        "shipping": {
+            "weight_kg": 13.05,
+            "dimensions_cm": {
+                "l": 57,
+                "w": 17,
+                "h": 35
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 29,
+        "name": "Stopwatch Digital Casio HS-3V-1R",
+        "brand": "Casio",
+        "category": "Peralatan Waktu",
+        "code": "SP029",
+        "sku": "SP029",
+        "price_idr": 1131037,
+        "price_formatted": "Rp 1.131.037",
+        "currency": "IDR",
+        "sizes": [
+            "All Size"
+        ],
+        "colors": [
+            "Putih",
+            "Merah/Hitam"
+        ],
+        "stock": 80,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Stopwatch Digital Casio HS-3V-1R menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Bahan cepat kering membantu menjaga rasa nyaman setelah aktivitas berat. Sertifikasi mutu tersedia tergantung kategori produk. Direkomendasikan untuk latihan harian maupun kompetisi. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Warna dan gaya dirancang agar mudah dipadukan dengan perlengkapan lain. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif. Garansi resmi tersedia sesuai kebijakan merek terkait. Dukungan purna jual tersedia melalui layanan pelanggan yang responsif. Distribusi berat yang baik membantu menjaga stabilitas saat bergerak cepat. Produk ini dibuat dari material pilihan yang dirancang untuk ketahanan jangka panjang. Konstruksi tahan benturan membantu menjaga bentuk tetap stabil lebih lama. Kemasan produk ramah lingkungan dan dapat didaur ulang. Struktur yang stabil memberikan rasa aman saat dipakai dalam berbagai kondisi. Detail reflektif meningkatkan visibilitas ketika digunakan di cahaya minim. Grip anti-slip menjaga kontrol tetap maksimal saat kondisi licin. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Daya tahan terbukti pada penggunaan intens selama berminggu-minggu. Penguncian yang presisi membuat penyesuaian menjadi lebih mudah. Tekstur permukaan dirancang agar mencengkeram dengan baik di banyak jenis permukaan. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Perawatan mudah: cukup dibersihkan dengan kain lembut dan dikeringkan alami. Bobot yang seimbang membantu gerakan tetap natural dan efisien.",
+        "shipping": {
+            "weight_kg": 1.09,
+            "dimensions_cm": {
+                "l": 89,
+                "w": 18,
+                "h": 25
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    },
+    {
+        "id": 30,
+        "name": "Baju Renang Arena Powerskin Carbon Air2",
+        "brand": "Arena",
+        "category": "Pakaian Olahraga",
+        "code": "SP030",
+        "sku": "SP030",
+        "price_idr": 3488029,
+        "price_formatted": "Rp 3.488.029",
+        "currency": "IDR",
+        "sizes": [
+            "28",
+            "30",
+            "32",
+            "34"
+        ],
+        "colors": [
+            "Hitam/Putih",
+            "Merah"
+        ],
+        "stock": 70,
+        "image_url": "https://via.placeholder.com/600x600",
+        "description": "Baju Renang Arena Powerskin Carbon Air2 menawarkan perpaduan fungsi, kenyamanan, dan gaya untuk menunjang performa olahraga Anda. Perawatan mudah: cukup dibersihkan dengan kain lembut dan dikeringkan alami. Tekstur permukaan dirancang agar mencengkeram dengan baik di banyak jenis permukaan. Lapisan dalam halus untuk meminimalkan risiko iritasi pada kulit. Daya tahan terbukti pada penggunaan intens selama berminggu-minggu. Ventilasi pada bagian utama menjaga sirkulasi udara tetap optimal. Tersedia berbagai ukuran untuk menyesuaikan bentuk tubuh pengguna. Grip anti-slip menjaga kontrol tetap maksimal saat kondisi licin. Direkomendasikan untuk latihan harian maupun kompetisi. Dukungan purna jual tersedia melalui layanan pelanggan yang responsif. Bobot yang seimbang membantu gerakan tetap natural dan efisien. Desain ergonomis membantu mengurangi kelelahan saat penggunaan intensif. Penguncian yang presisi membuat penyesuaian menjadi lebih mudah. Garansi resmi tersedia sesuai kebijakan merek terkait. Produk ini dibuat dari material pilihan yang dirancang untuk ketahanan jangka panjang. Struktur panel mengoptimalkan fleksibilitas pada titik-titik penting. Kualitas dijaga dengan inspeksi akhir sebelum pengiriman. Struktur yang stabil memberikan rasa aman saat dipakai dalam berbagai kondisi. Produksi mengikuti standar mutu yang ketat untuk menjamin keaslian. Model ini cocok untuk pemula hingga pengguna tingkat lanjutan. Distribusi berat yang baik membantu menjaga stabilitas saat bergerak cepat. Teknologi bantalan membantu meredam getaran agar kenyamanan tetap terjaga. Komponen kunci telah melalui pengujian kualitas untuk memastikan performa konsisten. Instruksi penggunaan disertakan untuk memaksimalkan manfaat. Kemasan produk ramah lingkungan dan dapat didaur ulang. Sertifikasi mutu tersedia tergantung kategori produk. Bahan cepat kering membantu menjaga rasa nyaman setelah aktivitas berat. Konstruksi tahan benturan membantu menjaga bentuk tetap stabil lebih lama. Detail reflektif meningkatkan visibilitas ketika digunakan di cahaya minim.",
+        "shipping": {
+            "weight_kg": 9.84,
+            "dimensions_cm": {
+                "l": 51,
+                "w": 33,
+                "h": 28
+            }
+        },
+        "warranty": "Garansi resmi 12 bulan (syarat & ketentuan berlaku)",
+        "return_policy": "Dapat diretur dalam 7 hari setelah diterima jika tidak sesuai/bermasalah."
+    }
+]
